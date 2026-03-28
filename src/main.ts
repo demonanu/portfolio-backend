@@ -8,7 +8,7 @@ async function bootstrap() {
   app.enableCors({
     origin: [
       /^http:\/\/localhost(:\d+)?$/,
-      /\.vercel\.app$/,
+      'https://portfolio-frontend-delta-three.vercel.app',
     ],
     methods: ['GET', 'POST', 'PUT', 'DELETE', 'OPTIONS'],
     allowedHeaders: ['Content-Type', 'Authorization'],
